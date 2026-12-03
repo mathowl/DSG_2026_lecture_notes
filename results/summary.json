@@ -1,0 +1,73 @@
+{
+  "bounds": {
+    "C_star": 33450.66666666667,
+    "C_epsilon": 33785.17333333334,
+    "alpha_c_infinity": 94.71359292392236,
+    "pair_sufficient_alpha_infinity": 47.35679646196118,
+    "beta2_upper_bound": 40.10059204764169,
+    "pair_sufficient_alpha_euclidean": 20.050296023820845
+  },
+  "cases": [
+    {
+      "alpha": 0.1,
+      "final_error": 13.005869925913885,
+      "tail_rms_error": 22.328673451755773,
+      "max_H": 27007.342162584184,
+      "initial_error": 21.213203435596427,
+      "function_evaluations": 52406
+    },
+    {
+      "alpha": 1.0,
+      "final_error": 9.739636741317752e-15,
+      "tail_rms_error": 7.136556057578559e-14,
+      "max_H": 26056.026328838936,
+      "initial_error": 21.213203435596427,
+      "function_evaluations": 51065
+    },
+    {
+      "alpha": 60.0,
+      "final_error": 1.7769118642034836e-14,
+      "tail_rms_error": 8.920036248936914e-14,
+      "max_H": 25369.68926522954,
+      "initial_error": 21.213203435596427,
+      "function_evaluations": 50915
+    }
+  ],
+  "isolated_lorenz_finite_time_largest_exponent": 0.9174487687444862,
+  "estimated_pair_exponent_crossing_alpha": 0.4587243843722431,
+  "exponent_shift_estimates": {
+    "0.1": 0.7174487687444862,
+    "1.0": -1.082551231255514,
+    "60.0": -119.08255123125551
+  },
+  "validation": {
+    "initial_states_in_ellipsoid": true,
+    "all_sampled_states_in_ellipsoid": true,
+    "strong_pair_bound_max_positive_residual": 0.0,
+    "strong_synchronization_observed": true,
+    "below_sufficient_bounds_synchronization_observed": true,
+    "weak_case_tail_separation_observed": true,
+    "scalar_linear_max_scaled_error": 2.2419740551808587e-15,
+    "refinement": [
+      {
+        "alpha": 0.1,
+        "horizon": 2.0,
+        "max_state_difference": 1.0082410817346954e-07,
+        "max_error_difference": 1.7476747160571904e-08
+      },
+      {
+        "alpha": 1.0,
+        "horizon": 2.0,
+        "max_state_difference": 3.3257148146503823e-09,
+        "max_error_difference": 4.008411380596044e-09
+      },
+      {
+        "alpha": 60.0,
+        "horizon": 2.0,
+        "max_state_difference": 9.442473469789547e-10,
+        "max_error_difference": 1.5759804060263225e-09
+      }
+    ]
+  },
+  "interpretation": "Finite-time observations and exponent estimates are not proofs of uniform contraction."
+}

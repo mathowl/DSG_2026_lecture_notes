@@ -1,0 +1,55 @@
+{
+  "parameters": {
+    "sigma": 10.0,
+    "r": 28.0,
+    "b": 2.6666666666666665,
+    "epsilon": 0.01
+  },
+  "solver": {
+    "method": "DOP853",
+    "rtol": 1e-10,
+    "atol": 1e-12,
+    "max_step": 0.02
+  },
+  "initial_states": [
+    [
+      -10.0,
+      10.0,
+      25.0
+    ],
+    [
+      10.0,
+      5.0,
+      30.0
+    ]
+  ],
+  "couplings": [
+    0.1,
+    1.0,
+    60.0
+  ],
+  "t_end": 60.0,
+  "sample_spacing": 0.005,
+  "state_portrait_interval": [
+    10.0,
+    60.0
+  ],
+  "lyapunov": {
+    "warmup": 20.0,
+    "duration": 200.0,
+    "renormalization_interval": 0.5,
+    "initial_tangent": [
+      0.5773502691896258,
+      0.5773502691896258,
+      0.5773502691896258
+    ]
+  },
+  "provenance": "New specified realizations; original figure settings are unknown.",
+  "versions": {
+    "python": "3.13.7 | packaged by Anaconda, Inc. | (main, Sep  9 2025, 19:54:37) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.6",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

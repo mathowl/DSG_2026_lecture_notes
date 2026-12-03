@@ -1,0 +1,4 @@
+# Versions used for the supplied reference results.
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
